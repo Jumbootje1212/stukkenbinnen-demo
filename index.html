@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StukkenBinnen | Voorbeelddata</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#203138;font:14px "Segoe UI",Arial,sans-serif;--line:#e2e9e6;--p:#1f4d3f;--muted:#54656a}
+button,input,select{font:inherit;color:inherit;min-width:0}button,select{cursor:pointer}button,.search,.month,.brand,nav,.top,.tools,.heading,.filters,.client,.badge,.demo,label,.actions{display:flex;align-items:center;gap:9px}
+button{background:none;border:0;padding:0;font-weight:600;justify-content:center}button:hover,tr:hover{background:#f3f8f5}button:hover{color:var(--p)}button:disabled{opacity:.55;cursor:default}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header,.panel,.month{background:white;border-bottom:1px solid var(--line)}
+.top,main{width:min(1120px,92%);margin:auto}.top,.heading,.tools,.actions{justify-content:space-between}
+.top{height:76px}.brand{font-size:21px;letter-spacing:-.8px;font-weight:750}.brand svg{width:36px;height:36px}
+nav{height:100%;gap:26px}nav button{height:100%;padding:3px 6px 0;border-bottom:3px solid transparent;color:var(--muted)}nav .on{color:var(--p);border-color:var(--p)}
+.demo{color:#345b50;background:#e8f1ed;border-radius:20px;padding:7px 12px;font-size:13px;font-weight:600;gap:6px}.demo svg{width:16px}
+.heading{margin:34px 0 23px}h1{font-size:30px;letter-spacing:-1px;margin:0;font-weight:690}
+.month,.panel,.outline,.search,select,input[type=url]{border:1px solid #d6e0dc;border-radius:9px;box-shadow:0 2px 3px #20313804}
+.month{padding:0 3px;gap:0;font-weight:600}.month span{width:150px;display:flex;align-items:center;justify-content:center;gap:9px}.month button{width:35px;height:39px;border-radius:8px;color:var(--muted)}
+.panel{border-radius:15px;overflow:hidden}.tools{padding:19px 24px}.filters{gap:5px}.filters button{padding:8px 12px;border-radius:8px;color:#495e62;gap:8px}.filters b{font-size:12px;background:#edf1f0;padding:2px 6px;border-radius:6px}.filters .on{background:#e4f0ea;color:var(--p)}.on b{background:#cde3d8}
+.search{width:235px;padding:0 12px;height:38px;color:#687a7b}.search input{border:none;outline:none;width:100%}.search:focus-within{border-color:var(--p)}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-top:1px solid var(--line);padding:0 12px;height:60px}th{height:44px;background:#f8faf9;font-weight:600;font-size:13px;color:var(--muted)}th:first-child,td:first-child{padding-left:25px}td:last-child{padding-right:25px;width:115px}tbody tr{cursor:pointer}
+.client{font-weight:600;gap:12px;text-align:left;justify-content:start;font-size:15px}.initial{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--bg);color:var(--fg);font-size:12px;font-weight:700;flex:none}
+.badge{font-size:13px;width:fit-content;padding:5px 10px;border-radius:20px;gap:7px;font-weight:600;background:#fff3d8;color:#925804}.badge:before{content:"";width:7px;height:7px;border-radius:50%;background:#eda019}.s2{background:#ffe9ec;color:#bc3647}.s2:before{background:#e34f61}.s3{background:#e2f6ee;color:#107455}.s3:before{background:#19a578}
+td:nth-child(2),td:nth-child(5){color:#506366}.count{margin-left:25px;font-weight:600}.zero{color:#708181}
+.outline,.primary{padding:8px 13px;border-radius:8px;font-size:13px;gap:7px}.outline svg{width:15px;height:15px}.primary{color:white;background:var(--p);padding:12px 17px}.primary:hover{color:white;background:#173c32}
+.empty{padding:25px;text-align:center}.detail{max-width:740px;margin:0 auto 30px}.detail .panel{padding:24px 30px}.detail .heading{flex-wrap:wrap}
+select,input[type=url]{background:white;padding:11px;width:100%;margin:7px 0 16px}.check{padding:15px 0;border-bottom:1px solid var(--line);cursor:pointer}input[type=checkbox]{accent-color:var(--p);width:19px;height:19px;margin:0 4px 0 0}
+h2{font-size:18px;margin:10px 0}.actions{margin-top:20px;flex-wrap:wrap}.actions .outline{padding:11px 15px}.letter{line-height:1.6;overflow-wrap:anywhere}.link{color:var(--p);text-decoration:underline}.muted{color:var(--muted)}.notice{color:#107455;font-weight:600}
+.reminders,.schedule,.confirmation:not(:empty){display:flex;align-items:center;gap:8px}
+.reminders{justify-content:space-between;margin:-6px 0 16px}
+.schedule{font-size:13px;color:var(--muted)}.schedule svg{color:var(--p);width:16px}
+.confirmation:not(:empty){background:#e4f0ea;color:var(--p);border:1px solid #cde3d8;border-radius:9px;padding:12px 15px;margin-bottom:16px;line-height:1.45}
+footer{margin:14px 0 24px;color:#62736e;font-size:12px;line-height:1.5}
+.s4{background:#e8f1ed;color:var(--p)}.s4:before{background:var(--p)}
+.report{display:inline;color:var(--p);text-decoration:underline;text-underline-offset:3px}
+.portal{max-width:530px;margin:36px auto;line-height:1.5}
+.portal h1{font-size:24px}.portal p{margin:6px 0 18px}
+.portal ul{list-style:none;padding:0;margin:20px 0 24px;border-top:1px solid var(--line)}
+.portal li{padding:13px 0;border-bottom:1px solid var(--line)}
+.portal .primary{width:100%;font-size:16px;padding:15px}
+@media(max-height:850px){
+.detail .panel:not(.portal){padding-block:15px}
+.detail{margin-bottom:14px}.letter{line-height:1.45}.letter p,.letter ul{margin-block:8px}
+.actions{margin-top:12px}
+}
+@media(min-width:851px) and (max-height:850px){
+footer{margin:10px 0 12px}
+.heading{margin:21px 0 18px}
+.tools{padding-block:14px}td{height:54px}
+}
+@media(max-width:850px){
+nav svg{display:none}nav button{font-size:12px;padding-inline:0}
+.filters{flex-wrap:wrap}.filters button{letter-spacing:-.2px}
+.reminders{flex-direction:column;gap:12px;margin:0 0 14px}.schedule{font-size:12px;gap:5px}.reminders button{width:100%}
+.top{height:auto;flex-wrap:wrap;padding-top:15px}.brand{font-size:18px;gap:5px}.brand svg{width:30px}.demo{font-size:11px;padding:5px 8px}nav{order:2;width:100%;justify-content:space-between;gap:0;height:47px}
+.heading{margin:22px 0 16px}h1{font-size:22px}.month span{width:99px;font-size:12px}.month span svg{display:none}.month button{width:26px;height:34px}
+.tools{flex-direction:column-reverse;padding:13px 10px 10px;gap:10px}.search{width:100%}.filters{width:100%;justify-content:space-between;gap:0}.filters button{padding:7px 4px;font-size:12px;gap:3px}.filters b{font-size:10px;padding:2px 4px}
+table,tbody{display:block}thead{display:none}tbody tr{display:grid;grid-template-columns:1fr auto;gap:7px 3px;padding:14px;border-top:1px solid var(--line)}td,td:first-child,td:last-child{padding:0;border:none;height:auto;width:auto;font-size:12px;align-self:center}
+td:nth-child(3){grid-area:1/2;justify-self:end}td:nth-child(4){grid-area:3/1}td:nth-child(5){grid-area:4/1}td:last-child{grid-area:3/2/5/3;justify-self:end}
+.client{font-size:14px;gap:8px}.initial{width:28px;height:28px;border-radius:8px;font-size:10px}.badge{font-size:11px;padding:5px 7px;gap:4px}
+.count{margin:0}.count:before{content:"Ontbrekend: ";font-weight:400}td:nth-child(5):before{content:"Herinnering: "}td:nth-child(2),td:nth-child(4),td:nth-child(5){padding-left:36px}
+.detail .panel{padding:18px}.detail select{margin-bottom:6px}.letter{font-size:13px}.actions button{flex-grow:1}.detail h1{font-size:21px}
+}
+@media(max-width:365px){.heading{flex-wrap:wrap}.filters b,nav svg,.initial{display:none}td:nth-child(n){padding-left:0}}
+</style>
+<header><div class="top"><div class="brand"><svg viewBox="0 0 36 36" stroke="none" style="stroke:none"><rect x="1" y="1" width="34" height="34" rx="10" fill="#1f4d3f"/><path fill="#98c5b2" d="M7 9h12l4 4h5v13H7z"/><path fill="white" d="M6 17h7l3 4h5l3-4h6l-3 10H9z"/><path d="M18 7v9m-4-4 4 4 4-4" stroke="white" stroke-width="2.3"/></svg>StukkenBinnen</div><nav></nav><span class="demo"></span></div></header>
+<main></main>
+<script>
+const paths={
+Overzicht:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+Checklist:'M3 6l2 2 4-5M12 6h9M3 16l2 2 4-5M12 16h9',
+Herinnering:'M2 5h20v14H2z M2 6l10 7L22 6',
+Klantweergave:'M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0',
+clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
+test:'M9 3h6M10 3v7L4 20q0 1 1 1h14q1 0 1-1L14 10V3M8 14h8',
+left:'M15 6l-6 6 6 6',right:'M9 6l6 6-6 6',date:'M3 5h18v16H3zM7 3v4M17 3v4M3 10h18',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0M15 15l6 6'}
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
+const $=s=>document.querySelector(s), tabs=['Overzicht','Checklist','Herinnering','Klantweergave'], statuses=['Alle','Mist stukken','Te laat','Compleet','Gemeld']
+$('.demo').innerHTML=icon('test')+'Voorbeelddata'
+const clients=[
+['Studio Linden','SL','Moneybird','Sanne',5,false,4,'dceee5','245642'],
+['Bakkerij de Molen','BM','Exact Online','Daan',15,false,0,'ffeadc','ac5926'],
+['Van Dijk Montage','VD','SnelStart','Pieter',8,true,2,'dfeeff','3866a2'],
+['Bureau Noord','BN','Twinfield','Eva',13,false,6,'daf3ed','267769'],
+['Bloem & Blad','BB','Moneybird','Lotte',15,false,0,'fbe2ee','ad477b'],
+['Koster Transport','KT','Exact Online','Joris',3,true,1,'e2eaec','405d66'],
+['Praktijk de Linde','PL','SnelStart','Anne',7,false,5,'e6f1dc','4c792c'],
+['Atelier Vos','AV','Twinfield','Milan',15,false,8,'ffedd2','995d23']]
+const items=['Bankafschriften','Inkoopfacturen','Verkoopfacturen','Bonnetjes'], months='januari februari maart april mei juni juli augustus september oktober november december'.split(' ')
+let view=0,filter=0,clientIndex=0,offset=-1,query='',data,period
+const now=new Date(), records={},portalUrls=clients.map(c=>'https://portaal.example/'+c[1].toLowerCase())
+const missing=i=>items.filter((_,j)=>!(data[i].mask & 1<<j))
+const status=i=>!missing(i).length?3:data[i].reported?4:offset<-1||offset===-1&&clients[i][5]?2:1
+const fmt=d=>d.toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric'})
+function go(v){view=v;render();window.scrollTo(0,0)}
+function render(){
+const d=new Date(now.getFullYear(),now.getMonth()+offset,1)
+period=months[d.getMonth()]+' '+d.getFullYear()
+data=records[offset]??=clients.map(c=>({mask:offset>=0?0:c[4],last:offset>=0||!c[6]?'Geen':fmt(new Date(now.getFullYear(),now.getMonth()+offset+1,Math.max(1,now.getDate()-c[6])))}))
+$('nav').innerHTML=tabs.map((t,i)=>'<button aria-current="'+(view===i?'page':'false')+'" class="'+(view===i?'on':'')+'" onclick="go('+i+')">'+icon(t)+t+'</button>').join('')
+$('main').className=view?'detail':''
+if(view===3)return clientPreview()
+$('main').innerHTML='<div class="heading"><h1>'+['Klantoverzicht','Checklist','Herinnering'][view]+'</h1><div class="month"><button aria-label="Vorige maand" onclick="offset--;render()">'+icon('left')+'</button><span>'+icon('date')+period[0].toUpperCase()+period.slice(1)+'</span><button aria-label="Volgende maand" onclick="offset++;render()">'+icon('right')+'</button></div></div><section class="panel"></section>'
+if(view)return detail()
+$('.panel').insertAdjacentHTML('beforebegin','<div class="reminders"><span class="schedule">'+icon('clock')+'Automatische planning: elke 5e van de maand · 09:00</span><button class="primary" id="bulk"></button></div><div class="confirmation" role="status"></div>')
+$('.panel').innerHTML='<div class="tools"><div class="filters"></div><label class="search">'+icon('search')+'<input type="search" aria-label="Klant zoeken" placeholder="Klant zoeken..." oninput="query=this.value;rows()"></label></div><table><thead><tr><th>Klant</th><th>Software</th><th>Status</th><th>Ontbrekend</th><th>Laatste herinnering</th><th></th></tr></thead><tbody></tbody></table><div class="empty" hidden>Geen klanten gevonden.</div>'
+$('main').insertAdjacentHTML('beforeend','<footer>Roadmap (nog niet actief): directe koppeling met Moneybird, Exact Online en SnelStart.</footer>')
+$('.search input').value=query;rows()
+}
+function rows(){
+const ids=clients.map((_,i)=>i).filter(i=>clients[i][0].toLowerCase().includes(query.trim().toLowerCase()))
+$('.filters').innerHTML=statuses.map((s,i)=>'<button class="'+(filter===i?'on':'')+'" aria-pressed="'+(filter===i)+'" onclick="filter='+i+';rows()">'+s+'<b>'+ids.filter(j=>!i||status(j)===i).length+'</b></button>').join('')
+const visible=ids.filter(i=>!filter||status(i)===filter)
+const pending=visible.filter(i=>status(i)<3&&!data[i].sent)
+const bulk=$('#bulk'), n=pending.length
+$('.confirmation').textContent=''
+bulk.innerHTML=icon('Herinnering')+(n===1?'Stuur 1 herinnering':'Stuur alle '+n+' herinneringen')+' (demo)'
+bulk.disabled=!n
+bulk.onclick=()=>{
+  pending.forEach(markSent)
+  rows()
+  $('.confirmation').textContent=(n===1?'1 herinnering':n+' herinneringen')+' voor '+period+' als verstuurd gemarkeerd. Er is geen e-mail verzonden.'
+}
+$('tbody').innerHTML=visible.map(i=>{
+const c=clients[i],s=status(i)
+return '<tr onclick="clientIndex='+i+';go(1)"><td><button class="client"><span class="initial" style="--bg:#'+c[7]+';--fg:#'+c[8]+'">'+c[1]+'</span>'+c[0]+'</button></td><td>'+c[2]+'</td><td><span class="badge s'+s+'">'+(s===4?'Door klant gemeld':statuses[s])+'</span></td><td><span class="count '+(s>=3?'zero':'')+'">'+(s===4?0:missing(i).length)+'</span></td><td>'+data[i].last+'</td><td><button class="outline" aria-label="Bekijk '+c[0]+'">Bekijk'+icon('right')+'</button></td></tr>'}).join('')
+$('.empty').hidden=!!$('tbody').children.length
+}
+function clientPreview(){
+  const m=missing(clientIndex), reported=data[clientIndex].reported
+  $('main').innerHTML='<section class="panel portal"><h1>'+clients[clientIndex][0]+'</h1><p class="muted">Stukken voor '+period+'</p>'+
+    (!m.length?'<p>Alle stukken zijn binnen.</p>':reported?
+      '<p role="status">Bedankt! Je hebt gemeld dat je de stukken hebt geüpload.</p>':
+      '<h2>Openstaande stukken</h2><ul>'+m.map(x=>'<li>'+x+'</li>').join('')+'</ul><button class="primary" onclick="confirmUpload()">Ik heb dit geüpload</button>')+'</section>'
+}
+function confirmUpload(){
+  data[clientIndex].reported=true
+  filter=0
+  query=''
+  clientPreview()
+}
+function valid(){try{return /^https?:$/.test(new URL(portalUrls[clientIndex]).protocol)}catch{return false}}
+function detail(){
+const c=clients[clientIndex],m=missing(clientIndex),r=data[clientIndex]
+$('.panel').innerHTML='<label for="customer"><strong>Klant</strong></label><select id="customer" onchange="clientIndex=+this.value;detail()">'+clients.map((a,i)=>'<option value="'+i+'" '+(clientIndex===i?'selected':'')+'>'+a[0]+'</option>').join('')+'</select><div id="body"></div>'
+if(view===1){
+$('#body').innerHTML='<h2>Ontvangen stukken</h2>'+items.map((t,j)=>'<label class="check"><input type="checkbox" '+(!m.includes(t)?'checked':'')+' onchange="if(!this.checked)data[clientIndex].reported=false;data[clientIndex].mask^=1<<'+j+';if(!missing(clientIndex).length)data[clientIndex].reported=false;data[clientIndex].sent=false;progress()">'+t+'</label>').join('')+'<p class="muted" id="progress"></p><label for="url"><strong>Bestaande uploadlink</strong></label><input id="url" type="url" placeholder="https://..." oninput="portalUrls[clientIndex]=this.value.trim();data[clientIndex].sent=false;progress()"><div class="muted" id="hint"></div><div class="actions"><button class="outline" onclick="go(0)">Terug naar overzicht</button><button class="primary" onclick="go(2)">Bekijk herinnering '+icon('right')+'</button></div>'
+$('#url').value=portalUrls[clientIndex];progress();return
+}
+if(r.reported){
+  $('#body').innerHTML='<h2>Upload gemeld door de klant</h2><p>De klant heeft voor '+period+' gemeld dat alles is geüpload. Er staat geen herinnering meer klaar.</p><button class="outline" onclick="go(1)">Bekijk checklist</button>'
+  return
+}
+$('#body').innerHTML=(!m.length?'<h2>Alle stukken zijn binnen</h2><p>Voor '+period+' is geen herinnering nodig.</p>':'<h2>Voorbeeld van de e-mail</h2><div class="letter"><p>Aan: '+c[3].toLowerCase()+'@'+c[1].toLowerCase()+'.example<br>Onderwerp: Ontbrekende stukken voor '+period+'</p><hr style="border:0;border-top:1px solid var(--line)"><p>Beste '+c[3]+',</p>Voor de administratie van '+c[0]+' over '+period+' missen we nog het volgende:<ul>'+m.map(x=>'<li>'+x+'</li>').join('')+'</ul>Wil je dit via de volgende link aanleveren?<br><span class="link"></span><p>Alles geüpload? Bevestig met één klik: <button class="report" onclick="go(3)">[link]</button></p><p>Alvast bedankt!</p>Met vriendelijke groet,<br>Marit de Boer<br>Administratiekantoor Westbeek</div>')+'<p role="status" class="notice">'+(m.length?(r.sent?'Als verstuurd gemarkeerd. Er is geen e-mail verzonden.':!valid()?'Vul eerst een geldige uploadlink in op de checklist.':''):'')+'</p><div class="actions"><button class="outline" onclick="go(1)">Terug naar checklist</button>'+(m.length?'<button class="primary" '+(!valid()||r.sent?'disabled':'')+' onclick="mark()">Markeer als verstuurd (demo)</button>':'')+'</div>'
+if(m.length)$('.link').textContent=valid()?portalUrls[clientIndex]:'[Uploadlink ontbreekt]'
+}
+function progress(){
+$('#progress').textContent=(4-missing(clientIndex).length)+' van de 4 ontvangen'+(data[clientIndex].reported?'. De klant meldt dat alles is geüpload. Controleer de stukken. Als je een vinkje weghaalt, vervalt de melding.':'')
+$('#hint').textContent=valid()?'De klant gebruikt deze link om stukken aan te leveren.':'Plak een volledige link die begint met https:// of http://.'
+}
+function markSent(i){data[i].last=fmt(new Date());data[i].sent=true}
+function mark(){markSent(clientIndex);detail()}
+render()
+</script></html>
+
+
+
